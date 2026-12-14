@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "persistence-aware-nids-eval"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Mahdia
+    given-names: Abdessamad
+    orcid: "https://orcid.org/0009-0001-5072-7246"
+    affiliation: "Faculty of Applied Sciences of Taza, Sidi Mohamed Ben Abdellah University"
+  - family-names: Tazi
+    given-names: El Bachir
+    affiliation: "Faculty of Applied Sciences of Taza, Sidi Mohamed Ben Abdellah University"
+preferred-citation:
+  type: article
+  title: "Persistence-Aware Evaluation of Chronological Flow-Based Network Intrusion Detection"
+  authors:
+    - family-names: Mahdia
+      given-names: Abdessamad
+    - family-names: Tazi
+      given-names: El Bachir
+  journal: "Journal of Communications Software and Systems"
+  status: submitted

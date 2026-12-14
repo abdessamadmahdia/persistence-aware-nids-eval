@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paeval"
+version = "1.0.0"
+description = "Persistence-aware evaluation of chronological network intrusion detection"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Abdessamad Mahdia"}, {name = "El Bachir Tazi"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23", "scikit-learn>=1.2"]
+
+[project.optional-dependencies]
+experiments = ["pandas>=1.5", "lightgbm>=4.0", "river==0.26.1"]
+test = ["pytest", "pandas>=1.5"]
+
+[tool.setuptools]
+packages = ["paeval"]
